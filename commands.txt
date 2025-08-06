@@ -1,0 +1,9 @@
+gblend verify-contract 0xfa8156b607f67aF9D711dd68fb77F34FD8d645E1 BlendedCounter \
+    --verifier blockscout \
+    --verifier-url https://testnet.fluentscan.xyz/api/ \
+    --constructor-args 0xC430ab6aF8167ef85546dEc3064755f08250Cd6d
+
+gblend verify-contract 0xC430ab6aF8167ef85546dEc3064755f08250Cd6d PowerCalculator.wasm \
+    --wasm \
+    --verifier blockscout \
+    --verifier-url https://testnet.fluentscan.xyz/api/
